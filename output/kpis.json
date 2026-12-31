@@ -1,0 +1,15 @@
+{
+  "Claims": 20000,
+  "BilledAmount": 52961544.26,
+  "AllowedAmount": 34153485.65,
+  "ContractualAdjustment": 18808058.61,
+  "PaidAmount": 29653261.8,
+  "WriteOffAmount": 351335.34,
+  "OutstandingAmount": 4148888.51,
+  "InsuredClaims": 18859,
+  "InitialDenials": 2317,
+  "InitialDenialRate": 0.12285911236014635,
+  "CollectionRealization": 0.8682352982615701,
+  "AROver90": 2050593.39,
+  "AROver90Share": 0.49425126393671154
+}

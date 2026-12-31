@@ -1,0 +1,7 @@
+DenialReasonID,DenialReason
+0,Not initially denied
+1,Eligibility
+2,Authorization
+3,Coding
+4,Duplicate
+5,Timely filing
